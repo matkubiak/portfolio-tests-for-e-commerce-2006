@@ -1,0 +1,34 @@
+{
+  "validSearchTerms": [
+    {
+      "term": "wireless headphones",
+      "expectedCategory": "Electronics",
+      "minExpectedResults": 5
+    },
+    {
+      "term": "running shoes",
+      "expectedCategory": "Clothing, Shoes & Jewelry",
+      "minExpectedResults": 5
+    },
+    {
+      "term": "laptop stand",
+      "expectedCategory": "Electronics",
+      "minExpectedResults": 3
+    }
+  ],
+  "invalidSearchTerms": [
+    {
+      "term": "xyzqwerty789nonsense",
+      "description": "Random gibberish that should return no meaningful results"
+    },
+    {
+      "term": "asdfjkl12345zzznoexist",
+      "description": "Another nonsensical term to test no-results scenario"
+    }
+  ],
+  "productSearchTerm": "usb c hub",
+  "departmentSearch": {
+    "term": "python programming",
+    "department": "Books"
+  }
+}

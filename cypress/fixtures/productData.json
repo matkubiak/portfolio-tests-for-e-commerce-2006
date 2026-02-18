@@ -1,0 +1,16 @@
+{
+  "addToCartProduct": {
+    "searchTerm": "usb c hub",
+    "description": "A commonly available, low-cost product for cart testing"
+  },
+  "quantityUpdateProduct": {
+    "searchTerm": "AA batteries",
+    "description": "Consumable product that typically supports quantity changes"
+  },
+  "expectedProductPageElements": [
+    "productTitle",
+    "productPrice",
+    "addToCartButton",
+    "productImage"
+  ]
+}

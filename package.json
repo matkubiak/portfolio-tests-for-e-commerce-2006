@@ -1,0 +1,27 @@
+{
+  "name": "amazing-shop-cypress-e2e-portfolio",
+  "version": "1.0.0",
+  "description": "My portfolio of Cypress E2E test suite for Amazing Shop — shows Page Object Model, custom commands, fixtures, intercepts, and production-grade test architecture.",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:headed": "cypress run --headed --browser chrome",
+    "cy:run:spec": "cypress run --spec",
+    "test": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "automation",
+    "page-object-model"
+  ],
+  "author": "Mateusz Kubiak",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.10.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "invalidUser": {
+    "email": "fake_test_user_12345@noemail.invalid",
+    "password": "FakeP@ssw0rd!2026",
+    "description": "Deliberately invalid credentials for UI validation testing"
+  },
+  "emptyEmail": {
+    "email": "",
+    "description": "Empty email to test required field validation"
+  },
+  "malformedEmail": {
+    "email": "notanemail",
+    "description": "Malformed email to test format validation"
+  }
+}

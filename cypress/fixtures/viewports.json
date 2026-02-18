@@ -1,0 +1,30 @@
+{
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "description": "Standard desktop resolution"
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024,
+      "description": "iPad portrait resolution"
+    },
+    "mobile": {
+      "width": 375,
+      "height": 812,
+      "description": "iPhone X / 12 / 13 resolution"
+    },
+    "smallMobile": {
+      "width": 320,
+      "height": 568,
+      "description": "iPhone SE / small mobile resolution"
+    }
+  },
+  "responsiveElements": {
+    "navBar": "#nav-belt",
+    "searchBar": "#twotabsearchtextbox",
+    "hamburgerMenu": "#nav-hamburger-menu",
+    "cartIcon": "#nav-cart"
+  }
+}
